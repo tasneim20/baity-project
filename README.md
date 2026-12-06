@@ -39,13 +39,13 @@ Project Screenshots
 01. Home Page
 
 <p align="center">
-  <img src="./baity-home.webp" width="100%" alt="Baity Home Page"/>
+  <img src="./baity-home.webp.webp" width="100%" alt="Baity Home Page"/>
 </p>
 
 02. Explore Jordan's Governorates
 
 <p align="center">
-  <img src="./baity-governorates.webp" width="100%" alt="Baity Governorates"/>
+ <img src="./baity-governorates.webp.webp" width="100%" alt="Baity Governorates"/>
 </p>
 
 Main Features
